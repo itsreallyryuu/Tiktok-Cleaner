@@ -44,11 +44,7 @@ java = ["src/test/java", "src/test/kotlin"]
 resources = ["src/test/resources"]
 
 [dependencies]
-<<<<<<< HEAD
 implementation = ["kotlin-stdlib", "androidx.annotation:annotation:1.11.0"]
-=======
-implementation = ["kotlin-stdlib"]
->>>>>>> branch 'main' of https://github.com/itsreallyryuu/Tiktok-Cleaner.git
 
 [android]
 namespace = "com.app.tiktokcleaner"
